@@ -1,0 +1,31 @@
+Candidate_ID,Name,Skills,Experience,Education,Certifications,Location
+C001,Rahul Sharma,"Python,SQL,Machine Learning,Power BI",4,B.Tech,2,Bangalore
+C002,Priya Nair,"Python,Deep Learning,TensorFlow,SQL",6,M.Tech,4,Hyderabad
+C003,Arjun Patel,"Java,SQL,Spring Boot",5,B.Tech,1,Pune
+C004,Neha Gupta,"Python,Data Analysis,Excel,Power BI",3,B.Tech,2,Chennai
+C005,Amit Verma,"Python,Machine Learning,SQL,Azure",7,M.Tech,5,Bangalore
+C006,Sneha Iyer,"Python,SQL,Power BI,Excel",2,B.Tech,1,Mumbai
+C007,Rohit Singh,"Python,Machine Learning,Deep Learning",5,PhD,4,Hyderabad
+C008,Divya Rao,"Python,SQL,Tableau,Power BI",4,M.Tech,3,Bangalore
+C009,Vikram Kumar,"Java,Oracle,SQL",8,B.Tech,2,Delhi
+C010,Anjali Mehta,"Python,Machine Learning,TensorFlow,Azure",6,M.Tech,4,Pune
+C011,Karan Joshi,"Python,SQL,Machine Learning",3,B.Tech,2,Bangalore
+C012,Meera Kapoor,"Python,Power BI,Excel",2,M.Tech,1,Hyderabad
+C013,Sanjay Kumar,"Java,Spring Boot,MySQL",6,B.Tech,2,Chennai
+C014,Pooja Reddy,"Python,Deep Learning,TensorFlow,SQL",7,PhD,5,Bangalore
+C015,Nikhil Jain,"Python,Machine Learning,Power BI",5,M.Tech,3,Mumbai
+C016,Ritika Shah,"Python,SQL,Data Analysis",4,B.Tech,2,Pune
+C017,Harish Rao,"Python,Machine Learning,Azure",8,M.Tech,4,Bangalore
+C018,Ayesha Khan,"Python,SQL,Power BI,Tableau",5,B.Tech,3,Delhi
+C019,Mohit Agarwal,"Java,SQL,Oracle",7,B.Tech,2,Hyderabad
+C020,Shreya Das,"Python,Machine Learning,Deep Learning,TensorFlow",6,PhD,5,Bangalore
+C021,Vinay Kumar,"Python,SQL,Excel",2,B.Tech,1,Chennai
+C022,Akash Mishra,"Python,Machine Learning,Power BI,SQL",5,M.Tech,3,Bangalore
+C023,Nisha Menon,"Python,Deep Learning,Azure",4,M.Tech,2,Mumbai
+C024,Raj Malhotra,"Java,Spring Boot,SQL",6,B.Tech,2,Pune
+C025,Kavya Nair,"Python,Power BI,SQL,Machine Learning",5,M.Tech,4,Hyderabad
+C026,Aditya Sinha,"Python,Machine Learning,SQL,Azure",7,M.Tech,5,Bangalore
+C027,Simran Kaur,"Python,Data Analysis,Excel",3,B.Tech,2,Delhi
+C028,Manoj Verma,"Python,SQL,TensorFlow,Machine Learning",6,M.Tech,4,Chennai
+C029,Ishita Roy,"Python,Power BI,Machine Learning",4,B.Tech,3,Bangalore
+C030,Suresh Pillai,"Python,SQL,Machine Learning,Power BI,Azure",9,PhD,6,Bangalore
